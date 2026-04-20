@@ -1,0 +1,6 @@
+{
+"host":"db",
+"db":"pokecards",
+"username":"root",
+"password":"test"
+}
